@@ -11,8 +11,9 @@ public static void main(String[] args) {
      System.out.println("enter a third number as b");
     c=sc.nextInt();
     int x=(a>b)?a:b;
-     c= (c>x)?c:b;
+    c = (c > x) ? c : x;
     System.out.println(" greater num is "+c);
    
 }
 }
+// one line concept int c=(a>b)?((a>c)?a:c):((b>c)?b:c);
