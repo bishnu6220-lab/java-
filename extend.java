@@ -1,0 +1,6 @@
+/**
+ * extend
+ */
+public class extend {
+
+}
